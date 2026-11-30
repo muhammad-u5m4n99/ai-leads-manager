@@ -69,7 +69,7 @@ Daily schedule (10:00) ──▶ Find un-followed "New" leads ──▶ Send fol
 |---|---|
 | ![Alert](screenshots/hot-lead-alert.png) | ![Follow-up](screenshots/follow-up-email.png) |
 
-🎥 **Demo video:** [watch the full walkthrough](LINK_TO_DEMO_VIDEO)
+🎥 **Demo video:** [watch the full walkthrough]([LINK_TO_DEMO_VIDEO](https://youtu.be/Ma37QATbU-Y))
 
 ## Testing
 
