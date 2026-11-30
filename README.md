@@ -2,8 +2,7 @@
 
 **Capture, qualify and follow up on every website lead automatically, built with n8n and Google Gemini.**
 
-![AI Leads Manager](docs/cover.png)
-
+[![Watch the demo](docs/cover.png)](https://youtu.be/Ma37QATbU-Y)
 > **Project type:** Portfolio prototype built to a real client requirement. Self-hosted n8n (Docker). Not yet deployed for a client.
 
 ---
@@ -69,7 +68,6 @@ Daily schedule (10:00) ──▶ Find un-followed "New" leads ──▶ Send fol
 |---|---|
 | ![Alert](screenshots/hot-lead-alert.png) | ![Follow-up](screenshots/follow-up-email.png) |
 
-🎥 **Demo video:** [watch the full walkthrough]([LINK_TO_DEMO_VIDEO](https://youtu.be/Ma37QATbU-Y))
 
 ## Testing
 
