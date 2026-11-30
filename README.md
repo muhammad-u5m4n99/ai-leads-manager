@@ -2,7 +2,7 @@
 
 **Capture, qualify and follow up on every website lead automatically, built with n8n and Google Gemini.**
 
-[![Watch the demo](docs/cover2.png)](https://youtu.be/Ma37QATbU-Y)
+[![Watch the demo](docs/cover2.png)](https://youtu.be/qAia3VnYUdM)
 > **Project type:** Portfolio prototype built to a real client requirement. Self-hosted n8n (Docker). Not yet deployed for a client.
 
 ---
