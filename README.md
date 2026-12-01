@@ -71,7 +71,7 @@ Daily schedule (10:00) ──▶ Find un-followed "New" leads ──▶ Send fol
 
 ## Testing
 
-Tested with **10** test leads covering 
+Tested with **10** test leads 
 
 ## Setup
 
